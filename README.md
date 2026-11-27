@@ -57,11 +57,3 @@ The complete project report, including deployment screenshots, technical configu
 ## Learning Outcomes
 
 This project provided practical experience in cloud computing, GPU-based AI deployment, model quantization, CUDA acceleration, cybersecurity analysis, and technical troubleshooting.
-
-## Acknowledgement
-
-Special thanks to my instructor, NASTALIQUE TARIQ, for assigning this practical project and encouraging hands-on learning.
-
-## Disclaimer
-
-This project was conducted for educational and cybersecurity research purposes in a controlled environment.
